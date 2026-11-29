@@ -1,17 +1,15 @@
 {
-  "checkedAt": "2026-11-28T21:51:37.982Z",
-  "date": "2026-11-29",
-  "expected": 8,
+  "checkedAt": "2026-11-29T18:18:27.563Z",
+  "date": "2026-11-30",
+  "expected": 6,
   "got": 0,
   "missing": [
     "mien-bac",
     "mien-trung:hue",
-    "mien-trung:khanh-hoa",
-    "mien-trung:kon-tum",
-    "mien-nam:da-lat",
-    "mien-nam:kien-giang",
-    "mien-nam:tien-giang",
-    "mega-645"
+    "mien-trung:phu-yen",
+    "mien-nam:ca-mau",
+    "mien-nam:dong-thap",
+    "mien-nam:tp-ho-chi-minh"
   ],
   "ok": false,
   "disagreements": []

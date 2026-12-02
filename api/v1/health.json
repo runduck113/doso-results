@@ -1,17 +1,9 @@
 {
-  "checkedAt": "2026-12-02T09:25:01.708Z",
+  "checkedAt": "2026-12-02T12:35:47.961Z",
   "date": "2026-12-02",
   "expected": 7,
-  "got": 0,
-  "missing": [
-    "mien-bac",
-    "mien-trung:da-nang",
-    "mien-trung:khanh-hoa",
-    "mien-nam:can-tho",
-    "mien-nam:dong-nai",
-    "mien-nam:soc-trang",
-    "mega-645"
-  ],
-  "ok": false,
+  "got": 7,
+  "missing": [],
+  "ok": true,
   "disagreements": []
 }

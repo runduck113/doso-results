@@ -1,5 +1,332 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T09:25:01.708Z",
-  "results": {}
+  "updatedAt": "2026-12-02T12:35:46.824Z",
+  "results": {
+    "mien-bac": {
+      "kind": "traditional",
+      "typeId": "mien-bac",
+      "date": "2026-12-02",
+      "draw": {
+        "dac-biet": [
+          "87304"
+        ],
+        "nhat": [
+          "24329"
+        ],
+        "nhi": [
+          "64570",
+          "43007"
+        ],
+        "ba": [
+          "44068",
+          "82657",
+          "31355",
+          "98301",
+          "03759",
+          "42514"
+        ],
+        "tu": [
+          "6806",
+          "5261",
+          "1541",
+          "7240"
+        ],
+        "nam": [
+          "5642",
+          "6763",
+          "2332",
+          "2358",
+          "1160",
+          "4930"
+        ],
+        "sau": [
+          "374",
+          "019",
+          "388"
+        ],
+        "bay": [
+          "93",
+          "77",
+          "38",
+          "57"
+        ]
+      },
+      "source": "xosodaiphat.com + minhngoc.net.vn",
+      "sources": [
+        "xosodaiphat.com",
+        "minhngoc.net.vn"
+      ],
+      "confidence": "confirmed"
+    },
+    "mien-trung:da-nang": {
+      "kind": "traditional",
+      "typeId": "mien-trung:da-nang",
+      "date": "2026-12-02",
+      "draw": {
+        "tam": [
+          "03"
+        ],
+        "bay": [
+          "932"
+        ],
+        "sau": [
+          "8509",
+          "1267",
+          "4062"
+        ],
+        "nam": [
+          "7305"
+        ],
+        "tu": [
+          "10916",
+          "54170",
+          "31167",
+          "96624",
+          "06956",
+          "12223",
+          "91314"
+        ],
+        "ba": [
+          "93760",
+          "39415"
+        ],
+        "nhi": [
+          "37871"
+        ],
+        "nhat": [
+          "77796"
+        ],
+        "dac-biet": [
+          "604920"
+        ]
+      },
+      "source": "xosodaiphat.com + minhngoc.net.vn",
+      "sources": [
+        "xosodaiphat.com",
+        "minhngoc.net.vn"
+      ],
+      "confidence": "confirmed"
+    },
+    "mien-trung:khanh-hoa": {
+      "kind": "traditional",
+      "typeId": "mien-trung:khanh-hoa",
+      "date": "2026-12-02",
+      "draw": {
+        "tam": [
+          "72"
+        ],
+        "bay": [
+          "194"
+        ],
+        "sau": [
+          "7094",
+          "1230",
+          "6595"
+        ],
+        "nam": [
+          "6710"
+        ],
+        "tu": [
+          "27334",
+          "28407",
+          "31783",
+          "08467",
+          "62223",
+          "20063",
+          "73600"
+        ],
+        "ba": [
+          "44641",
+          "27916"
+        ],
+        "nhi": [
+          "10511"
+        ],
+        "nhat": [
+          "87636"
+        ],
+        "dac-biet": [
+          "121624"
+        ]
+      },
+      "source": "xosodaiphat.com + minhngoc.net.vn",
+      "sources": [
+        "xosodaiphat.com",
+        "minhngoc.net.vn"
+      ],
+      "confidence": "confirmed"
+    },
+    "mien-nam:can-tho": {
+      "kind": "traditional",
+      "typeId": "mien-nam:can-tho",
+      "date": "2026-12-02",
+      "draw": {
+        "tam": [
+          "44"
+        ],
+        "bay": [
+          "124"
+        ],
+        "sau": [
+          "4554",
+          "5156",
+          "0707"
+        ],
+        "nam": [
+          "6909"
+        ],
+        "tu": [
+          "57010",
+          "93031",
+          "67192",
+          "40812",
+          "86490",
+          "72376",
+          "51630"
+        ],
+        "ba": [
+          "34534",
+          "25149"
+        ],
+        "nhi": [
+          "46082"
+        ],
+        "nhat": [
+          "80803"
+        ],
+        "dac-biet": [
+          "889272"
+        ]
+      },
+      "source": "xosodaiphat.com + minhngoc.net.vn",
+      "sources": [
+        "xosodaiphat.com",
+        "minhngoc.net.vn"
+      ],
+      "confidence": "confirmed"
+    },
+    "mien-nam:dong-nai": {
+      "kind": "traditional",
+      "typeId": "mien-nam:dong-nai",
+      "date": "2026-12-02",
+      "draw": {
+        "tam": [
+          "39"
+        ],
+        "bay": [
+          "856"
+        ],
+        "sau": [
+          "5762",
+          "0536",
+          "7831"
+        ],
+        "nam": [
+          "5182"
+        ],
+        "tu": [
+          "32256",
+          "32432",
+          "74886",
+          "13648",
+          "93990",
+          "37257",
+          "97455"
+        ],
+        "ba": [
+          "65481",
+          "59888"
+        ],
+        "nhi": [
+          "91358"
+        ],
+        "nhat": [
+          "38918"
+        ],
+        "dac-biet": [
+          "700231"
+        ]
+      },
+      "source": "xosodaiphat.com + minhngoc.net.vn",
+      "sources": [
+        "xosodaiphat.com",
+        "minhngoc.net.vn"
+      ],
+      "confidence": "confirmed"
+    },
+    "mien-nam:soc-trang": {
+      "kind": "traditional",
+      "typeId": "mien-nam:soc-trang",
+      "date": "2026-12-02",
+      "draw": {
+        "tam": [
+          "07"
+        ],
+        "bay": [
+          "854"
+        ],
+        "sau": [
+          "4212",
+          "7007",
+          "6488"
+        ],
+        "nam": [
+          "9812"
+        ],
+        "tu": [
+          "12854",
+          "94351",
+          "22368",
+          "57973",
+          "87054",
+          "73491",
+          "17044"
+        ],
+        "ba": [
+          "30080",
+          "05269"
+        ],
+        "nhi": [
+          "92483"
+        ],
+        "nhat": [
+          "57154"
+        ],
+        "dac-biet": [
+          "822659"
+        ]
+      },
+      "source": "xosodaiphat.com + minhngoc.net.vn",
+      "sources": [
+        "xosodaiphat.com",
+        "minhngoc.net.vn"
+      ],
+      "confidence": "confirmed"
+    },
+    "mega-645": {
+      "kind": "vietlott",
+      "typeId": "mega-645",
+      "date": "2026-12-02",
+      "draw": {
+        "numbers": [
+          4,
+          15,
+          29,
+          36,
+          39,
+          40
+        ]
+      },
+      "source": "xosodaiphat.com",
+      "sources": [
+        "xosodaiphat.com"
+      ],
+      "confidence": "single"
+    }
+  },
+  "pushedRegions": [
+    "mien-bac",
+    "mien-nam",
+    "mien-trung"
+  ]
 }

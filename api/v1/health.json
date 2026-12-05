@@ -1,18 +1,17 @@
 {
-  "checkedAt": "2026-12-04T22:07:26.634Z",
-  "date": "2026-12-05",
-  "expected": 9,
+  "checkedAt": "2026-12-05T18:26:23.235Z",
+  "date": "2026-12-06",
+  "expected": 8,
   "got": 0,
   "missing": [
     "mien-bac",
-    "mien-trung:da-nang",
-    "mien-trung:dak-nong",
-    "mien-trung:quang-ngai",
-    "mien-nam:binh-phuoc",
-    "mien-nam:hau-giang",
-    "mien-nam:long-an",
-    "mien-nam:tp-ho-chi-minh",
-    "power-655"
+    "mien-trung:hue",
+    "mien-trung:khanh-hoa",
+    "mien-trung:kon-tum",
+    "mien-nam:da-lat",
+    "mien-nam:kien-giang",
+    "mien-nam:tien-giang",
+    "mega-645"
   ],
   "ok": false,
   "disagreements": []
